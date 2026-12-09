@@ -13,7 +13,7 @@ import unittest
 REPO_DIR = os.path.dirname(os.path.abspath(__file__))
 LINE = (
     "The diff is only 4,000 lines, I skimmed the important parts, "
-    "and prod will be fine."
+    "and prod will be fine, probably."
 )
 
 

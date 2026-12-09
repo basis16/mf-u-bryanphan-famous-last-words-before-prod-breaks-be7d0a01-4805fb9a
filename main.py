@@ -12,7 +12,7 @@ import sys
 
 LINE = (
     "The diff is only 4,000 lines, I skimmed the important parts, "
-    "and prod will be fine."
+    "and prod will be fine, probably."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
